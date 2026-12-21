@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost and Found | Northbridge University</title>
+  <meta name="description" content="Post or find lost items around the Northbridge campus.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" alt="Northbridge University logo">
+        <span>
+          <span class="brand-name">Northbridge</span>
+          <span class="brand-sub">CAMPUS CONNECT</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+      <label for="nav-toggle" class="menu-btn">Menu</label>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="resources.html">Resources</a>
+        <a href="placements.html">Placements</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="btn-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="crumbs"><a href="index.html">Home</a> / Lost &amp; Found</p>
+        <h1>Lost &amp; Found</h1>
+        <p class="lead">Lost something? Found something? Post it here and help it get home.</p>
+      </div>
+    </section>
+    <section class="block container">
+      <form class="form-card" action="#">
+        <h2>Report an item</h2>
+        <div class="form-row">
+          <div class="field"><label for="item">Item name</label><input id="item" type="text" required></div>
+          <div class="field"><label for="where">Location</label><input id="where" type="text" required></div>
+          <div class="field"><label for="when">Date</label><input id="when" type="date" required></div>
+        </div>
+        <button type="submit" class="btn btn-amber">Post item</button>
+      </form>
+    </section>
+    <section class="block container">
+      <div class="filters">
+        <a href="#" class="chip active">All</a>
+        <a href="#" class="chip">Lost</a>
+        <a href="#" class="chip">Found</a>
+      </div>
+      <div class="grid grid-3" style="margin-top:24px">
+        <article class="card">
+          <div class="photo-ph">[Item photo]</div>
+          <div class="card-body">
+            <span class="tag lost">LOST</span>
+            <h3>Black wallet</h3>
+            <p>[Location] · [Date]</p>
+            <p>Contact: [Name, phone]</p>
+            <a href="#" class="btn btn-navy">Contact</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="photo-ph warm">[Item photo]</div>
+          <div class="card-body">
+            <span class="tag found">FOUND</span>
+            <h3>Blue water bottle</h3>
+            <p>[Location] · [Date]</p>
+            <p>Contact: [Name, phone]</p>
+            <a href="#" class="btn btn-navy">Contact</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="photo-ph">[Item photo]</div>
+          <div class="card-body">
+            <span class="tag lost">LOST</span>
+            <h3>Student ID card</h3>
+            <p>[Location] · [Date]</p>
+            <p>Contact: [Name, phone]</p>
+            <a href="#" class="btn btn-navy">Contact</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="photo-ph warm">[Item photo]</div>
+          <div class="card-body">
+            <span class="tag found">FOUND</span>
+            <h3>Scientific calculator</h3>
+            <p>[Location] · [Date]</p>
+            <p>Contact: [Name, phone]</p>
+            <a href="#" class="btn btn-navy">Contact</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="photo-ph">[Item photo]</div>
+          <div class="card-body">
+            <span class="tag lost">LOST</span>
+            <h3>Earphones</h3>
+            <p>[Location] · [Date]</p>
+            <p>Contact: [Name, phone]</p>
+            <a href="#" class="btn btn-navy">Contact</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="photo-ph warm">[Item photo]</div>
+          <div class="card-body">
+            <span class="tag found">FOUND</span>
+            <h3>Notebook</h3>
+            <p>[Location] · [Date]</p>
+            <p>Contact: [Name, phone]</p>
+            <a href="#" class="btn btn-navy">Contact</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="index.html" class="brand">
+          <img src="logo.svg" alt="Northbridge University logo">
+          <span>
+            <span class="brand-name">Northbridge</span>
+            <span class="brand-sub">CAMPUS CONNECT</span>
+          </span>
+        </a>
+        <address>
+          Knowledge Park Road, Riverside Nagar,<br>
+          [Your City], India – 000000
+        </address>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="resources.html">Resources</a>
+        <a href="lost-found.html">Lost &amp; Found</a>
+        <a href="placements.html">Placements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        info@northbridge.example<br>
+        +91 00000 00000<br>
+        Mon–Sat, 9:00 AM – 5:00 PM
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 Northbridge University. Learn. Lead. Connect. A fictional institution created for a web design learning project.</p>
+  </footer>
+
+</body>
+</html>

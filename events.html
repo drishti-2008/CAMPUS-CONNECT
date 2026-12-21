@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | Northbridge University</title>
+  <meta name="description" content="Upcoming events at Northbridge University.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" alt="Northbridge University logo">
+        <span>
+          <span class="brand-name">Northbridge</span>
+          <span class="brand-sub">CAMPUS CONNECT</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+      <label for="nav-toggle" class="menu-btn">Menu</label>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html" class="active">Events</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="resources.html">Resources</a>
+        <a href="placements.html">Placements</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="btn-login">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="crumbs"><a href="index.html">Home</a> / Campus Events</p>
+        <h1>Campus Events</h1>
+        <p class="lead">Find what is happening on campus and register in a few clicks.</p>
+        <form class="search-row" action="#" role="search">
+          <label for="q" class="sr-only" style="position:absolute;left:-9999px">Search events</label>
+          <input id="q" type="search" placeholder="Search events by name or club">
+          <button type="submit" class="btn btn-amber">Search</button>
+        </form>
+      </div>
+    </section>
+    <section class="block container">
+      <div class="filters">
+        <a href="#" class="chip active">All</a>
+        <a href="#" class="chip">Technical</a>
+        <a href="#" class="chip">Cultural</a>
+        <a href="#" class="chip">Sports</a>
+        <a href="#" class="chip">Workshops</a>
+        <a href="#" class="chip">Seminars</a>
+      </div>
+    </section>
+    <section class="block container">
+      <div class="featured">
+        <div class="photo-ph">[Featured event photo]</div>
+        <div class="card-body">
+          <span class="tag lost">FEATURED</span>
+          <h2>Northbridge Annual Fest 2027</h2>
+          <p class="event-meta">20 Mar 2027 · 9:00 AM · Main Campus</p>
+          <p>Three days of music, technology, sport and food, open to every student of Northbridge.</p>
+          <a href="#" class="btn btn-navy">Register now</a>
+        </div>
+      </div>
+    </section>
+    <section class="block container">
+      <h2>All upcoming events</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="event-techfest.svg" alt="Laptop showing code" width="300" height="170">
+          <div class="card-body">
+            <span class="tag">Technical</span>
+            <h3>Northbridge TechFest</h3>
+            <p>15 Jan 2027 · 10:00 AM</p>
+            <p>Main Auditorium</p>
+            <a href="#" class="btn btn-navy">Register</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="event-cultural.svg" alt="Stage with curtains" width="300" height="170">
+          <div class="card-body">
+            <span class="tag">Cultural</span>
+            <h3>Annual Cultural Night</h3>
+            <p>28 Jan 2027 · 6:00 PM</p>
+            <p>Open Air Theatre</p>
+            <a href="#" class="btn btn-navy">Register</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="event-sports.svg" alt="Golden trophy" width="300" height="170">
+          <div class="card-body">
+            <span class="tag">Sports</span>
+            <h3>Inter-College Sports Meet</h3>
+            <p>10 Feb 2027 · 9:00 AM</p>
+            <p>Sports Ground</p>
+            <a href="#" class="btn btn-navy">Register</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="event-techfest.svg" alt="Laptop showing code" width="300" height="170">
+          <div class="card-body">
+            <span class="tag">Workshop</span>
+            <h3>Web Design Workshop</h3>
+            <p>18 Feb 2027 · 11:00 AM</p>
+            <p>Computer Lab 2</p>
+            <a href="#" class="btn btn-navy">Register</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="event-cultural.svg" alt="Stage with curtains" width="300" height="170">
+          <div class="card-body">
+            <span class="tag">Seminar</span>
+            <h3>Career Guidance Seminar</h3>
+            <p>25 Feb 2027 · 2:00 PM</p>
+            <p>Seminar Hall</p>
+            <a href="#" class="btn btn-navy">Register</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="event-sports.svg" alt="Golden trophy" width="300" height="170">
+          <div class="card-body">
+            <span class="tag">Cultural</span>
+            <h3>Music Fest</h3>
+            <p>05 Mar 2027 · 5:00 PM</p>
+            <p>Open Air Theatre</p>
+            <a href="#" class="btn btn-navy">Register</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="cta">
+      <h2>Organising an event?</h2>
+      <p>Club leaders can submit their event to appear here.</p>
+      <a href="contact.html" class="btn btn-amber">Submit an Event</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="index.html" class="brand">
+          <img src="logo.svg" alt="Northbridge University logo">
+          <span>
+            <span class="brand-name">Northbridge</span>
+            <span class="brand-sub">CAMPUS CONNECT</span>
+          </span>
+        </a>
+        <address>
+          Knowledge Park Road, Riverside Nagar,<br>
+          [Your City], India – 000000
+        </address>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="resources.html">Resources</a>
+        <a href="lost-found.html">Lost &amp; Found</a>
+        <a href="placements.html">Placements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        info@northbridge.example<br>
+        +91 00000 00000<br>
+        Mon–Sat, 9:00 AM – 5:00 PM
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 Northbridge University. Learn. Lead. Connect. A fictional institution created for a web design learning project.</p>
+  </footer>
+
+</body>
+</html>
